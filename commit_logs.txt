@@ -1,0 +1,39 @@
+2e14380 asfdgh
+8fa16c9 rtytry
+53bbaf0 take down
+ba78630 product video update
+561e43f video link updated
+c59aa81 Update
+9ace907 update
+4bc9f97 update
+2337d6b menu update
+f8726b3 Update KONNECT-2.pdf
+0345d05 update
+ff635b0 update
+7d37bfa update
+3cfb6c4 fix
+e243d40 ui fixes
+d07b2b6 fix
+627bb73 Update Worldwide.jsx
+da67426 UPDATE
+b57d6fb update
+1b67e67 Update Worldwide.jsx
+e3c4219 fix
+ea5bdfb update
+32c37f0 df
+ed9dd8f gmail update
+cfade25 seo update
+2fc0a94 update
+4b0eb59 update
+919de50 update
+ac6e31a chatbot fix, and hero section fix
+6e389da update
+898b79b update - certificate added and watch video button removed
+574b648 Update 7.glb
+fc855b7 bug fix
+d7ff7d9 card fix
+fc6a056 fix
+f9d38a9 update
+b8a50ff update
+a032ece update
+f0fba65 Initial commit
